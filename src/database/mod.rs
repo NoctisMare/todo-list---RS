@@ -3,6 +3,8 @@ use std::sync::OnceLock;
 use sqlx::{Pool, Sqlite, sqlite};
 use tokio::fs;
 
+pub mod todo_status;
+
 // database instace
 static DB: OnceLock<Pool<Sqlite>> = OnceLock::new();
 
