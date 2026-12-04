@@ -4,6 +4,7 @@ use sqlx::{Pool, Sqlite, sqlite};
 use tokio::fs;
 
 pub mod todo_status;
+pub mod todo;
 
 // database instace
 static DB: OnceLock<Pool<Sqlite>> = OnceLock::new();
